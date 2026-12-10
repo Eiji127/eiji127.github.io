@@ -8,3 +8,4 @@
 GitHub Pages は main ブランチの / (root) を公開元にします。
 サポートサイト: https://eiji127.github.io/marriage-form-creator-support/
 Fox Run サポート: https://eiji127.github.io/fox-run/ （プライバシーポリシー: https://eiji127.github.io/fox-run/privacy/）
+Suspect Hunt サポート: https://eiji127.github.io/suspect-hunt/ （プライバシーポリシー: https://eiji127.github.io/suspect-hunt/privacy/ ／ 英語: /suspect-hunt/en/, /suspect-hunt/privacy/en/）
