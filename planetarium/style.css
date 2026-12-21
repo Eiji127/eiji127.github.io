@@ -1,0 +1,17 @@
+/* プラネタリウム — 夜空の紺と真鍮色 */
+:root{--bg:#0d1326;--card:#151d38;--fg:#eef0f8;--muted:#a9b0cc;--line:#2a3459;--gold:#e8c88a;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;font-size:16px;line-height:1.8;-webkit-text-size-adjust:100%}
+.inner{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding:48px 0 28px;border-bottom:1px solid var(--line)}
+header h1{margin:0;font-size:30px;letter-spacing:.12em;color:var(--gold);font-weight:600}
+header p{margin:4px 0 0;color:var(--muted)}
+nav{padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+nav a{margin-right:18px}
+a{color:var(--gold)}
+nav a[aria-current]{color:var(--fg);text-decoration:none}
+main{padding:12px 0 40px}
+h2{font-size:18px;margin:32px 0 8px;color:var(--gold)}
+ul{padding-left:1.3em}
+.muted{color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--muted);font-size:13px}
